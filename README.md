@@ -1,18 +1,6 @@
-## Getting Started
+## Metodo A
+    En este método primero recorrí toda la lista de proyectos y fui revisando cuáles cumplían con el workload mínimo que se pedía. Los proyectos que sí cumplían los fui guardando en un TreeSet, usando un comparador para que se ordenaran automáticamente. Decidí ordenarlos primero por el workload de mayor a menor y, si dos proyectos tenían el mismo valor, los ordené por el código en orden alfabético para mantener un orden claro.
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## Metodo B
+    En este método utilicé un TreeMap para crear las categorías de proyectos y un TreeSet en cada una para que los elementos también quedaran ordenados. Después recorrí la lista y, según el workload y las tareas pendientes, fui colocando cada proyecto en la categoría que le correspondía. Al final solo devolví la categoría que se pidió como parámetro, convirtiendo el Set en una lista para facilitar el resultado.
 
-## Folder Structure
-
-The workspace contains two folders by default, where:
-
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
